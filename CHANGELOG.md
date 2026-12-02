@@ -1,3 +1,6 @@
+## V12.1.10
+- Updated Interface for 12.1.7.
+
 ## V12.1.9
 - Fixed a LibSharedMedia error on login. The addon registered a shared-media background texture it does not ship, which newer versions of LibSharedMedia report as an error.
 
